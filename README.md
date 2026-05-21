@@ -1,7 +1,7 @@
 # Hi there! I'm Putri 🚀
 
 ### 📬 About Me
-<li> I am currently a Data and Infrastructure Staff at a private institution </li>
+<li> I am currently a Data and Infrastructure Staff </li>
 <li> while simultaneously pursuing my Bachelor’s degree in Information Systems</li>
 
 
