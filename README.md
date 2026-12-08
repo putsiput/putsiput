@@ -1,7 +1,7 @@
 # Hi there! I'm Putri 🚀
 
 ### 📬 About Me
-<i> My passion for cybersecurity is driven by a core commitment to protecting people and organizations from evolving digital threats. Bringing together foundational skills in IT Support, Python, and AI engineering with strong problem-solving and teamwork capabilities, I approach technical challenges with discipline and precision. I strongly believe that effective security relies on strict regulatory compliance, clear communication, and proactive vigilance to uphold security policies across all levels. I am eager to support organizations in strengthening their cyber defenses and safeguarding critical systems. </i>
+<i> My passion for ai engineer and cybersecurity is driven by a core commitment to protecting people and organizations from evolving digital threats. Bringing together foundational skills in IT Support, Python, and AI engineering with strong problem-solving and teamwork capabilities, I approach technical challenges with discipline and precision. I strongly believe that effective security relies on strict regulatory compliance, clear communication, and proactive vigilance to uphold security policies across all levels. I am eager to support organizations in strengthening their cyber defenses and safeguarding critical systems. </i>
 
 
 ### 🤝 Connect with me 
